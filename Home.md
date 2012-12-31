@@ -1,1 +1,9 @@
-Welcome to the mud-server wiki!
+##Introduction
+
+mud-server is a partial MUD (multi-user dungeon) server with some of the necessary internal parts implemented. At the moment it is closer to a MUSH in actual features, though I think the code is clearly headed in a more of a MUD direction now than it was initially (i.e. there are classes and races and a spell or two).
+
+Such things, excluding some of the slightly more obvious include: counting of time (days increments into months and months into years), the beginnings of a primitive weather system that broadcasts weather messages, "theme" support which allows the use of a configuration file to specify the start date and time as well as the year system (reckoning, ex. 'AD' for Anno Dominus -- the year of our lord -- which may be familiar) and specifics names for the months and year, a simple chat system with channels
+
+##Missing Features
+
+At present there is no combat system at all, although some of the necessary bits for simplistic weapons and armor do. That is probably one of the more glaring lacks, although it is by no means the only one.

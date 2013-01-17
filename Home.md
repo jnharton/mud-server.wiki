@@ -7,3 +7,7 @@ Such things, excluding some of the slightly more obvious include: counting of ti
 ##Missing Features
 
 At present there is no combat system at all, although some of the necessary bits for simplistic weapons and armor do. That is probably one of the more glaring lacks, although it is by no means the only one.
+
+##Other Pages (in the Wiki)
+
+[Database Design](http://github.com/jnharton/mud-server/wiki/Database-Design)

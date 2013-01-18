@@ -21,7 +21,7 @@ Example (a player):
 * 3                     <- The player race (there's an enum for this)
 * 10                    <- The player class (there's an enum for that too)
 
-*Not every line is identical, despite a certain level of similarity. Essentially the first 6 fields are identical for every object (MUDObject) and any additional fields belong to or describe data for a particular unique type.
+*Not every line is identical, despite a certain level of similarity. Essentially the first 5 fields are identical for every object (MUDObject) and any additional fields belong to or describe data for a particular unique type.
 
 ## Loading the Database
 

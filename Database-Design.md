@@ -9,11 +9,17 @@ Example (a player):
 
 > 19#Nathan#P#This is an admin, it is also a player and a builder.#8#ckfpgtcnckvpgttqvgxcvequktfk#12,12,12,12,12,12#25,950,0,0#4#3#10
 
-* 19 <- The Database Reference Number (DBRef), equivalent to the line number in the text file.
-* Nathan <- The name of the object, in this case it is the name of a player.
-* P <- The single character 'flag' (see Flags) that indicates this is Player Object
+* 19                    <- The Database Reference Number (DBRef), equivalent to the line number in the text file.
+* Nathan                <- The name of the object, in this case it is the name of a player.
+* P                     <- The single character 'flag' (see Flags) that indicates this is Player Object
 * This is an admin,.... <- A description of the object
-* 8 <- The location of the object, which is also a Database Reference Number (DBRef), referring to the object this object is located within (generally a Room).
+* 8                     <- The location of the object, which is also a Database Reference Number (DBRef), referring to the object this object is located within (generally a Room).
+* ckfpgtcnckvpgttqv,... <- Password Data (obscured by simply encryption, a hashing of sorts -- only intended to help prevent plain text of passwords being a problem if the database were to be compromised in some fashion, this wouldn't prevent an admin from enabling the code to let them change your password).
+* 12,12,12,12,12,12     <- Player ability scores (for MUD purposed): STR, DEX, CON, INT, CHA, WIS ?
+* 25,950,0              <- Information about player money, this is fairly specific the way money is hard-coded at the moment. (In theory there is some code in place for flexibility, but a change would require some moderate code modification)
+* 4                     <- Player permissions (0 - USER, 1 - BUILD , 2 - ADMIN, 3 - WIZARD, 4 - GOD)
+* 3                     <- The player race (there's an enum for this)
+* 10                    <- The player class (there's an enum for that too)
 
 *Not every line is identical, despite a certain level of similarity. Essentially the first 6 fields are identical for every object (MUDObject) and any additional fields belong to or describe data for a particular unique type.
 

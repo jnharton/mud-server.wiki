@@ -10,5 +10,5 @@ At present there is no combat system at all, although some of the necessary bits
 
 ##Other Pages (in the Wiki)
 
-[Database Design](http://github.com/jnharton/mud-server/wiki/Database-Design)
-[Colored Output](https://github.com/jnharton/mud-server/wiki/Colored-Output)
+* [Database Design](http://github.com/jnharton/mud-server/wiki/Database-Design)
+* [Colored Output](https://github.com/jnharton/mud-server/wiki/Colored-Output)

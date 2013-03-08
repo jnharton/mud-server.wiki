@@ -15,7 +15,13 @@ At present there is no combat system at all, although some of the necessary bits
 
 ## Other Pages (in the Wiki)
 
+#### Information
+* [Features](https://github.com/jnharton/mud-server/wiki/Features)
+
+#### Use
+* [Installation & Setup](https://github.com/jnharton/mud-server/wiki/Installation-and-Setup)
+
+#### Design
 * [Database Design](http://github.com/jnharton/mud-server/wiki/Database-Design)
 * [Colored Output](https://github.com/jnharton/mud-server/wiki/Colored-Output)
 * [Commands](https://github.com/jnharton/mud-server/wiki/Commands)
-* [Installation & Setup](https://github.com/jnharton/mud-server/wiki/Installation-and-Setup)

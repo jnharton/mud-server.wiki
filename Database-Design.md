@@ -16,7 +16,7 @@ Example (a player):
 * 8                     <- The location of the object, which is also a Database Reference Number (DBRef), referring to the object this object is located within (generally a Room).
 * ckfpgtcnckvpgttqv,... <- Password Data (obscured by simply encryption, a hashing of sorts -- only intended to help prevent plain text of passwords being a problem if the database were to be compromised in some fashion, this wouldn't prevent an admin from enabling the code to let them change your password).
 * 12,12,12,12,12,12     <- Player ability scores (for MUD purposed): STR, DEX, CON, INT, CHA, WIS ?
-* 25,950,0              <- Information about player money, this is fairly specific the way money is hard-coded at the moment. (In theory there is some code in place for flexibility, but a change would require some moderate code modification)
+* 25,950,0,0            <- Information about player money, this is fairly specific the way money is hard-coded at the moment. (In theory there is some code in place for flexibility, but a change would require some moderate code modification)
 * 4                     <- Player permissions (0 - USER, 1 - BUILD , 2 - ADMIN, 3 - WIZARD, 4 - GOD)
 * 3                     <- The player race (there's an enum for this)
 * 10                    <- The player class (there's an enum for that too)

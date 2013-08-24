@@ -8,11 +8,11 @@ compile.cmd
 
 That should ask Java to compile the source (to bytecode) and output .class files and then run the main class. Ideally there will be a an actual pre-built jar that you can download at some point, but no such thing currently exists.
 
-Note: The code will create the necessary folders in the same directory where you run the class files, but right now you'd have to download my supplied data files and/or create your own by hand based on them. Hopefully in the future I will supply some kind of standard empty database or make the code generate such things.
+**Note:** The code will create the necessary folders in the same directory where you run the class files, if they don't exist.
 
 ## Setup the server
 
-Mostly, you just need to ensure the existence of certain data files, and then you should be able to run the program (post-compilation) without any trouble.
+Mostly, you just need to ensure the existence of certain data files, and then you should be able to run the program (post-compilation) without any trouble. If you include the setup parameter (see Running the Server) then the server will generate some basic files for you like a server MOTD template, an empty database and clean versions of several config files (without any custom data). It will also add a welcome message to the server's in-game bulletin board.
 
 At the moment, settings have to be manually adjusted in the source code, or manually entered every time the server is restarted. This is not ideal, but will have to do for now.
 
@@ -21,8 +21,12 @@ At the moment, settings have to be manually adjusted in the source code, or manu
 Simple. (see below)
 
 ```
-Usage: java -jar MUDServer.jar [--port <portnumber>] [--debug]
+Usage: java -jar MUDServer.jar [ parameters ]
 
-    --port  <port number> Specify the port for the server to listen on, default is ?
-    --debug               Enable debugging messages
+    --port  <port number>    Specify the port for the server to listen on, default is 4201
+    --db <database filename> Specifies the database file to load (from the databases directory)
+    --debug                  Enable debugging messages
+    --setup                  Run first time setup
 ```
+
+If you like the default port number, do not want debug on, and have already run the server initially with the '--setup' parameter then you can safely run it at any time with no parameters. The order of the parameters in the Usage line above is not crucial.

@@ -6,7 +6,7 @@ The database used for the game consists simply of a text file (default name is "
 
 Example (a player):
 
-> 19#Nathan#P#This is an admin, it is also a player and a builder.#8#ckfpgtcnckvpgttqvgxcvequktfk#12,12,12,12,12,12#25,950,0,0#4#3#10
+> 19#Nathan#P#This is an admin, it is also a player and a builder.#8#ckfpgtcnckvpgttqvgxcvequktfk#12,12,12,12,12,12#25,950,0,0#4#3#10#IC#0
 
 * 19                    <- The Database Reference Number (DBRef), equivalent to the line number in the text file.
 * Nathan                <- The name of the object, in this case it is the name of a player.
@@ -19,6 +19,8 @@ Example (a player):
 * 4                     <- Player permissions (0 - USER, 1 - BUILD , 2 - ADMIN, 3 - WIZARD, 4 - GOD)
 * 3                     <- The player race (there's an enum for this)
 * 10                    <- The player class (there's an enum for that too)
+* IC                    <- Player "status" string, there is where IC(In character) or EDT (Edit) would go
+* 0                     <- Player state (enum): alive, incapacitated, dead, ?
 
 *Not every line is identical, despite a certain level of similarity. Essentially the first 5 fields are identical for every object (MUDObject) and any additional fields belong to or describe data for a particular unique type.
 

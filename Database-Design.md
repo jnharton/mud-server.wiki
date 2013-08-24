@@ -1,7 +1,6 @@
 ## Basics
 
-The database used for the game consists simply of a text file named "db.txt". Within it is is a collection
-of lines, each of which specifies information for a MUDObject (or one of it's subclasses). The data is represented as individual fields separated by the '#' symbol. Some fields consist of comma separated values, often array data, where the text between each pair of commas is an element. If the line is prefixed with an ampersand symbol, '&', the line will be partially ignored when the database is loaded, which process will be described further below.
+The database used for the game consists simply of a text file (default name is "db.txt". Within it is is a collection of lines, each of which specifies information for a MUDObject (or one of it's subclasses). The data is represented as individual fields separated by the '#' symbol. Some fields consist of comma separated values, often array data, where the text between each pair of commas is an element. If the line is prefixed with an ampersand symbol, '&', the line will be partially ignored when the database is loaded, which process will be described further below.
 
 ## More Details
 

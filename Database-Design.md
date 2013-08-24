@@ -26,4 +26,8 @@ Example (a player):
 
 ## Loading the Database
 
-Coming Soon!
+Loading the database in the code consists largely of calling the constructor to get an instance (which should be "static" in the sense that there is only one, you can't get a second one) and invoking it's loadObjects(...) method with the appropriate parameters (not shown here).
+
+## Database Object
+
+The current design of the database is a static instance of ObjectDB (Java class) that holds various maps and collections of the game objects and methods for accessing objects in it. Generally speaking, you can access a given object in the database by name or it's database reference. Using a name has some ambiguity to it as you'll get the *first* object named that, whereas using a DBREF (database reference) which is an absolute reference will you the object with that ID and no other. I.e. the latter implies zero ambiguity.

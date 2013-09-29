@@ -1,6 +1,3 @@
-Adding an Ability to MUDServer
-------------------------------
-
 modify 'Abilities.java':
     Add a new Enum value (all caps) for the desired ability
     

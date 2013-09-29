@@ -11,6 +11,7 @@ Such things, excluding some of the slightly more obvious include: counting of ti
 
 #### Use
 * [Installation & Setup](https://github.com/jnharton/mud-server/wiki/Installation-and-Setup)
+* [Modifications: Adding an Ability](https://github.com/jnharton/mud-server/wiki/Adding-an-Ability-to-MUDServer)
 
 #### Design
 * [Database Design](http://github.com/jnharton/mud-server/wiki/Database-Design)

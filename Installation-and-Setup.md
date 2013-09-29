@@ -8,6 +8,8 @@ compile.cmd
 
 That should ask Java to compile the source (to bytecode) and output .class files and then run the main class. Ideally there will be a an actual pre-built jar that you can download at some point, but no such thing currently exists.
 
+Alternatively, if you have Eclipse (Java IDE), you can just make a new project and import the files. You should be able to run it relatively easily with the run button. It's possible you might encounter a few intial snags if the program can't find the file it needs or is unable to actually create new, clean ones (file permission issues?).
+
 **Note:** The code will create the necessary folders in the same directory where you run the class files, if they don't exist.
 
 ## Setup the server

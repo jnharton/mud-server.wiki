@@ -7,6 +7,7 @@ Such things, excluding some of the slightly more obvious include: counting of ti
 ## Other Pages (in the Wiki)
 
 #### Information
+* [Updates](http://github.com/jnharton/mud-server/wiki/Updates)
 * [Features](https://github.com/jnharton/mud-server/wiki/Features)
 
 #### Use

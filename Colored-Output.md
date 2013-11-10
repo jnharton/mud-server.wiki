@@ -47,7 +47,7 @@ To get a colored string output, one would approach this as follows:
 Using 's.write(...);' or 'client.write(...);' or even some version of 'send(...)' you would
 place a line of code within the string to output section such as:
 	
-	send(colors.get("red") + "RED" + color.get("white), client);
+	send(colors.get("red") + "RED" + colors.get("white"), client);
 
 OR
 

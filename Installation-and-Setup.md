@@ -29,7 +29,7 @@ At the moment, settings have to be manually adjusted in the source code, or manu
 Simple. (see below)
 
 ```
-Usage: java -jar MUDServer.jar [ parameters ]
+Usage: java -jar mud_server.jar [ parameters ]
 
     --port  <port number>    Specify the port for the server to listen on, default is 4201
     --db <database filename> Specifies the database file to load (from the databases directory)

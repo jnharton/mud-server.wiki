@@ -1,8 +1,8 @@
 ## Basics
 
-The database used for the game consists simply of a text file (default name is "db.txt". Within it is is a collection of lines, each of which specifies information for a MUDObject (or one of it's subclasses). The data is represented as individual fields separated by the '#' symbol. Some fields consist of comma separated values, often array data, where the text between each pair of commas is an element. If the line is prefixed with an ampersand symbol, '&', the line will be partially ignored when the database is loaded, which process will be described further below.
+The database used for the game consists simply of a text file, aka 'flat file', (default name is "db.txt"). Within it is is a collection of lines. Each line specifies information for a single game object. The game objects in the code are of the type MUDObject (or one of it's subclasses). The data is represented as individual fields separated by the '#' symbol. Some fields consist of comma separated values, often array data, where the text between each pair of commas is an element. If the line is prefixed with an ampersand symbol, '&', the line will be partially ignored when the database is loaded, which process will be described further below.
 
-## More Details
+## More Details - File Structure
 
 Example (a player):
 
@@ -23,6 +23,11 @@ Example (a player):
 * 0                     <- Player state (enum): alive, incapacitated, dead, ?
 
 *Not every line is identical, despite a certain level of similarity. Essentially the first 5 fields are identical for every object (MUDObject) and any additional fields belong to or describe data for a particular unique type.
+
+## Limitations
+
+The flat file method of storage used has a number of prominent limitations, namely that it requires that
+certain reserved characters not generally appear in the data. The number sign (#) is one of them as is the comma (,). While the latter may appear in plain strings like the description, some fields are treated as a set of elements with the comma as a separator. As such it should always appear only between two distinct elements.
 
 ## Loading the Database
 

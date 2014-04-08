@@ -7,8 +7,18 @@ Well, a theme is a file that defines some stuff, like month names (hardcoded to 
 ### Dynamically editable help files (No restart required to update them in-game)
 
 Okay, so a primitive line editor is fairly painful to use (boo!), but if you have direct access to the game's files you can just use a normal text editor (yay!). Once you've edited the file to your heart's content, you can type 'help @reload' from inside the game (or if you want to, you can restart the game) and it will reload the help files. Just test the changes with 'help <command/command alias>' to see the changes.
-* Help files are currently named after the original name of the command, so the command '@dig' would have '@dig.txt' for the name it's help file.
 * Help files only exist at present for commands.
+* Help files are currently named after the name of the command, so '@dig''s help file would be named '@dig.help'
+* Generally speaking, you must know the full name of the command (not the alias) to access the help file for it.
+
+Only staff with **BUILD** or higher permission (access) level can reload help file.
+
+### Account System (Under Construction)
+
+Again, a bit primitive, but it's there. Accounts can be created via the @accounts command, but it has to be done so by hand and the player must also be manually linked to it. Obviously, that is a somewhat painful process, but as noted this is a work in-progress. Once an account exists, however, it is possible to login to it in the same manner as you'd connect to a player at which point you can select a player from the menu
+presented and get into the game.
+
+* At the present times, Account(s) are not persisted across server reboots.
 
 ## Improvements
 

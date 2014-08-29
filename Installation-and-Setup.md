@@ -31,16 +31,16 @@ Simple. (see below)
 ```
 Usage: java -jar mud_server.jar [ parameters ]
 
-  --port  <port number>    Specify the port for the server to listen on, default is 4201
-  --db <database filename> Specifies the database file to load (from the databases directory)
-  --debug                  Enable debugging messages
-  --enable-logging         Enable logging of various things
-  --theme                  Use the specified theme file (from the theme directory)
-  --setup                  Run first time setup
-  --telnet                 Indicate that you'd like the server to handle pure telnet connections (i.e. character by character transmission)
+  --port  <port number> Specify the port for the server to listen on, default is 4000
+  --db <database>       Specifies the database file to load (databases directory)
+  --debug               Enable debugging messages
+  --enable-logging      Enable logging of various things
+  --theme               Use the specified theme file (theme directory)
+  --setup               Run first time setup
+  --telnet              Indicate that you'd like the server to handle pure telnet
 
-generally speaking, you will only use setup once, and can run the server with just that parameter if you just
-want to generate the necessary files and don't need debugging, logging, etc.
+* generally speaking, you will only use setup once, and can run the server with just that parameter if you just want to generate the necessary files and don't need anything else set
+* telnet connections here just means a raw connection sending one character at a time
 ```
 
-If you like the default port number, do not want debug on, and have already run the server initially with the '--setup' parameter then you can safely run it at any time with no parameters. The order of the parameters in the Usage line above is not crucial.
+If you like the default port number, do not want debugging on, etc and have already run the server initially with the '--setup' parameter then you can safely run it at any time with no parameters. The order of the parameters in the Usage line above is not crucial.

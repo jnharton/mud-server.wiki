@@ -1,4 +1,6 @@
-### <a name="top"></a>Index ###
+<a name="top"></a>
+
+### Index ###
 * [Theme Files (Interchangeable)](#itf)
 * [Dynamically Editable Help Files](#dehf)
 * In-Game Mail System

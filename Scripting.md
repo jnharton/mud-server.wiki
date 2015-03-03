@@ -4,17 +4,17 @@
 
 ## Functions
 
-add
-sub
-eq
-gt
-ge
-lt
-le
++ add
++ sub
++ eq
++ gt
++ ge
++ lt
++ le
 
-and
-if
++ and
++ if
 
-colors
-give
-prop
++ colors
++ give
++ prop

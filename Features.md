@@ -1,13 +1,5 @@
 <a name="top"></a>
 
-### Index ###
-* [Theme Files (Interchangeable)](#itf)
-* [Dynamically Editable Help Files](#dehf)
-* [OLC/In-Game Editor](#olc)
-* In-Game Mail System
-* In-Game Message Boards
-* [Account System](#as)
-
 ### <a name="itf"></a>Interchangeable "Theme" files
 
 So, what's a theme?
@@ -44,6 +36,8 @@ Example 2
 *The 'done' command both saves the room and exits the editor.*
 
 For more information and details, see: [Room Editor](https://github.com/jnharton/mud-server/wiki/room-editor)
+
+[top](#top)
 
 ### <a name="as"></a> Account System (Under Construction)
 

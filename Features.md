@@ -52,7 +52,7 @@ For more information and details, see: [Room Editor](https://github.com/jnharton
 Again, a bit primitive, but it's there. Accounts can be created via the @accounts command, but it has to be done so by hand and the player must also be manually linked to it. Obviously, that is a somewhat painful process, but as noted this is a work in-progress. Once an account exists, however, it is possible to login to it in the same manner as you'd connect to a player at which point you can select a player from the menu
 presented and get into the game.
 
-* At the present times, Account(s) are not persisted across server reboots.
+*At the present times, Account(s) are not persisted well across server reboots. They are, however, saved to files (nasty Java serialization) and recreated from those files. Unfortunately accounts loaded in such a manner don't do the greatest job of ensuring the appropriate characters are linked to them.*
 
 [top](#top)
 

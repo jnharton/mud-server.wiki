@@ -3,6 +3,7 @@
 ### Index ###
 * [Theme Files (Interchangeable)](#itf)
 * [Dynamically Editable Help Files](#dehf)
+* [OLC/In-Game Editor](#olc)
 * In-Game Mail System
 * In-Game Message Boards
 * [Account System](#as)
@@ -25,6 +26,24 @@ Okay, so a primitive line editor is fairly painful to use (boo!), but if you hav
 Only staff with **BUILD** or higher permission (access) level can reload help file.
 
 [top](#top)
+
+### <a name="olc"><a> In-Game Editing (Partial)
+
+There is support for editing certain types of MUDObjects inside the game, although it only works reliably for Room(s). It is command based, but operates within it's own mini-environment. When you type '@redit <room name/dbref' you are placed in editing mode and provided a restricted set of commands that only apply to the room editor. Changes are temporary unless saved ('save' or 'done') and a successfully executed command outputs 'Ok'. It's important to note that none of the normal game commands will work within this environment even though you are logged in.
+
+This system resembles, vaguely, Diku/Smaug OLC in that you are permitted to edit a certain subset of an object's properties/fields. However rather than typing the whole command at once like they do (see example1), my system requires you to enter "room editing mode" and then use room editor commands to modify the room, and then (after saving?) finish and exit the room editor (as seen in example 2).
+
+Example 1
+>redit name The Captain's Room
+
+Example 2
+> @redit room  
+> name The Captain's Room  
+> done  
+
+*The 'done' command both saves the room and exits the editor.*
+
+For more information and details, see: [Room Editor](https://github.com/jnharton/mud-server/wiki/room-editor)
 
 ### <a name="as"></a> Account System (Under Construction)
 

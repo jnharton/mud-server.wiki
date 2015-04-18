@@ -13,19 +13,29 @@ The language syntax, structure, etc is based on Fuzzball MPI (http://www.belfry.
 ## Functions
 
 ##### Numerical Comparisons  
-add (+), sub (-), eq, gt (>), ge (>=), lt (<), le (<=)
+add (+), sub (-)
 
-returns: *int/number*
+**returns:** *int/number*
+
+eq, gt (>), ge (>=), lt (<), le (<=)
+
+**returns:** *:true* or *:false*
 
 ***
 
 ##### Logical Operations and Branching
-and, if
+and, if, or
 
-returns: *:true or :false*
+**returns:** *:true* or *:false*
+
+***
+
+##### Properties
+set, prop
+
 ***
 
 ##### Special Functionality?
-colors, give, prop
+colors, create_item, dbref, give, rainbow
 
-returns: *empty string*
+**returns:** *empty string*

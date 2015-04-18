@@ -36,6 +36,10 @@ set, prop
 ***
 
 ##### Special Functionality?
-colors, create_item, dbref, give, rainbow
+give
 
 **returns:** *empty string*
+
+create_item, dbref
+
+**returns:** *int/number*

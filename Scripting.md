@@ -8,19 +8,24 @@ At the moment, there is no protection at all as to what can be modified and by w
 
 ## Basics
 
-The language syntax, structure, etc is based on Fuzzball MPI (http://www.belfry.com/fuzzball/mpihelp.html).
+The language syntax, structure, etc is based on Fuzzball MPI (http://www.belfry.com/fuzzball/mpihelp.html). Every function returns a String, but there are essentially three cases: an empty string (""), a string representation of a value ("5"), and a string token (":true"). These loosely equate to void, int/number, and boolean return types.
 
 ## Functions
 
 ##### Numerical Comparisons  
 add (+), sub (-), eq, gt (>), ge (>=), lt (<), le (<=)
 
+returns: *int/number*
+
 ***
 
 ##### Logical Operations and Branching
 and, if
 
+returns: *:true or :false*
 ***
 
 ##### Special Functionality?
 colors, give, prop
+
+returns: *empty string*

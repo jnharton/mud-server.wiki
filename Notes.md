@@ -1,5 +1,7 @@
 ## Notes
 
+### Important Directories
+    
 Some of the following directories need to exist before the game starts. '\' is the top directory
 for all the files. The code makes an attempt to find these folders and create them while it is setting
 up the game, and generates some basic data like an empty database and configuration files. That means
@@ -21,3 +23,8 @@ Obviously you need the program itself, so this is just excepting source and comp
 \data\spells   spell data, totally unused
 \data\theme    IMPORTANT! sets mud name as well as day/month/year for time, month names etc
 ```
+
+### Telnet ###
+
+Unless I misrecall, the present state of affairs is such that the telnet command line switch is utterly pointless since the code processes everything by character even if it gets a whole string at once.
+~ 9/2/2015

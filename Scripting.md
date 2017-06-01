@@ -8,7 +8,7 @@ At the moment, there is no protection at all as to what can be modified and by w
 
 ## Basics
 
-The language syntax, structure, etc is based on Fuzzball MPI (http://www.belfry.com/fuzzball/mpihelp.html). Every function returns a String, but there are essentially three cases: an empty string (""), a string representation of a value ("5"), and a string token (":true"). These loosely equate to void, int/number, and boolean return types.
+The language syntax, structure, etc is based on Fuzzball MPI (http://www.fuzzball.org/docs/mpihelp.html). Every function returns a String, but there are essentially three cases: an empty string (""), a string representation of a value ("5"), and a string token (":true"). These loosely equate to void, int/number, and boolean return types.
 
 ## Functions
 
@@ -31,15 +31,33 @@ and, if, or
 ***
 
 ##### Properties
-set, prop
+set
+
+*sets an interpreter variable*
+
+**returns:** *empty string*
+
+prop
+
+**returns:** *the property with the specified name from the given object*
 
 ***
 
 ##### Special Functionality?
 give
 
+*give a player an item*
+
 **returns:** *empty string*
 
-create_item, dbref
+create_item
+
+*create a new item based on a prototype*
+
+**returns:** *int/number*
+
+dbref
+
+*determine the database reference number of the object specified by name*
 
 **returns:** *int/number*

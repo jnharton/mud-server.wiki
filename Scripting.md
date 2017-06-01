@@ -12,7 +12,7 @@ The language syntax, structure, etc is based on Fuzzball MPI (http://www.fuzzbal
 
 ## Functions
 
-##### Numerical Comparisons  
+#### Numerical Comparisons  
 add (+), sub (-)
 
 **returns:** *int/number*
@@ -23,14 +23,14 @@ eq, gt (>), ge (>=), lt (<), le (<=)
 
 ***
 
-##### Logical Operations and Branching
+#### Logical Operations and Branching
 and, if, or
 
 **returns:** *:true* or *:false*
 
 ***
 
-##### Properties
+#### Properties
 set
 
 *sets an interpreter variable*
@@ -49,7 +49,7 @@ store
 
 ***
 
-##### Special Functionality?
+#### Special Functionality?
 give
 
 *give a player an item*

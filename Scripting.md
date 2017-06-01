@@ -41,6 +41,12 @@ prop
 
 **returns:** *the property with the specified name from the given object*
 
+store
+
+*store a value in a property set on the given object*
+
+**returns:** *empty string*
+
 ***
 
 ##### Special Functionality?

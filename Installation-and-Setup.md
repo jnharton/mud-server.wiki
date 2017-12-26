@@ -31,23 +31,23 @@ coming soon
 Unfortunately due to path specifiers issues the above modifications are necessary for the server to see the files. There are also a handful of issues with the supplied world data and the path mess makes the setup parameter put things in the wrong place.
 
 ### Outdated Info
-In theory, to 'install' the server is super easy, just download a zip of the source code and run:
+<s>In theory, to 'install' the server is super easy, just download a zip of the source code and run:</s>
 
 ```
 compile.cmd
 ```
 
-That should ask Java to compile the source (to bytecode) and output .class files and then run the main class. Ideally there will be a an actual pre-built jar that you can download at some point, but no such thing currently exists.
+<s>That should ask Java to compile the source (to bytecode) and output .class files and then run the main class. Ideally there will be a an actual pre-built jar that you can download at some point, but no such thing currently exists.</s>
 
-Alternatively, if you have Eclipse (Java IDE), you can just make a new project and import the files. You should be able to run it relatively easily with the run button. It's possible you might encounter a few intial snags if the program can't find the file it needs or is unable to actually create new, clean ones (file permission issues?). Additionally, you can run the following file:
-
-```
+<s>Alternatively, if you have Eclipse (Java IDE), you can just make a new project and import the files. You should be able to run it relatively easily with the run button. It's possible you might encounter a few intial snags if the program can't find the file it needs or is unable to actually create new, clean ones (file permission issues?). Additionally, you can run the following file:</s>  
+  
+```  
 build.xml
 ```
 
-As an Ant build and it will generate a jar file for you that can be run as described in the repository README.md. However in this case you will have to copy the data folder to the location where the jar file or the server won't be able to find the data it needs to run. It will generate some basic folders and files (hopefully enough to get started), but it might have some minor issues.
+<s>As an Ant build and it will generate a jar file for you that can be run as described in the repository README.md. However in this case you will have to copy the data folder to the location where the jar file or the server won't be able to find the data it needs to run. It will generate some basic folders and files (hopefully enough to get started), but it might have some minor issues.</s>
 
-**Note:** The code will create the necessary folders in the same directory where you run the class files, if they don't exist.
+<s>**Note:** The code will create the necessary folders in the same directory where you run the class files, if they don't exist.</s>
 
 ## Setup the server
 

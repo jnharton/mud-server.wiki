@@ -1,5 +1,36 @@
-## 'Installing' the server ##
+## 'Installing' the server
 
+### Windows
+
+coming soon
+
+### Linux
+
+`Compile: javac -d ../../game -sourcepath src -cp libs/gson-2.8.2.jar src/mud/MUDServer.java  `  
+`Run: java -Xms128m -Xmx1024m -cp libs/gson-2.8.2.jar:. mud.MUDServer --port 5000 --debug --enable-logging --module dnd-fr`
+
+1. download source
+2. download google gson (jar)
+3. make a working folder, copy downloads to it, and then cd to that folder
+4. unzip source
+5. OPTIONAL?: run 'dos2unix' on all source/data files
+6. create 'libs' dir at same level as 'src' dir (mud-server-master/MUDServer/src)
+7. copy google gson into 'libs'
+8. make 'game' directory in working folder
+9. copy 'data' dir (at same level as 'src' dir) to 'game' dir
+10. copy 'libs' dir to game directory
+11. modify source file 'MUDServer.jar' so that:  
+    `the statically defined data paths use Linux/UNIX style path separators (forward slash)`  
+    `the references to 'zones.txt' are similarly fixed`  
+    `the references to the databases folder are similarly fixed (involved in loading themes etc)`  
+    `fix path spec in load races`  
+    `fix motd path in messageOfTheDay() function [line 16848]`
+12. compile code so that compiled tree ends up in 'game' [see 'javac' command above']
+13. run compiled code (DO NOT USE setup PARAMETER)      [see 'java' command above]
+
+Unfortunately due to path specifiers issues the above modifications are necessary for the server to see the files. There are also a handful of issues with the supplied world data and the path mess makes the setup parameter put things in the wrong place.
+
+### Outdated Info
 In theory, to 'install' the server is super easy, just download a zip of the source code and run:
 
 ```

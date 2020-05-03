@@ -1,4 +1,17 @@
 ## Recent
+**April 30, 2020 (pushed May 2, 2020)**
+- added tiny bit of documentation to Client
+- made arguments to Dungeon constructor final
+- worked on chat channel related stuff, incl. listing output format and a new parameter 'protect'
+- updated help files for: chat, party
+- added help file: @edit
+- updated topic files: policies
+- added topic file: policy-logging
+- had a pass at fixing the fact that channels could be written to by anyone who passed the restriction
+- fixed inclusion of shortname in chat message under certain circumstances
+- fixed a problem with cmd_pconfig(...) that could crash the server if the syntax was incorrect
+- added 'threads' parameter to @debug
+
 **April 29, 2020**
 - added a smidge of documentation to ObjectDB
 - changed ObjectFlag and MudUtils as necessary to enable specifying multiple object types per flag

@@ -1,4 +1,10 @@
-## Help File Format
+## Basics
+
+Help files are simply text files containing a written description of how a command works and how to use it.
+
+Within the game they are accessed by typing 'help <command name/topic>'
+
+## File Format
 
 `<command name - lowercase>` ( not shown )<br>
 `<command name - uppercase>`

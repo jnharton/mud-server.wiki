@@ -19,4 +19,4 @@ mud-server is a partially completed MUD (multi-user dungeon) server with some of
 * [Commands](https://github.com/jnharton/mud-server/wiki/Commands)
 * [Colored Output](https://github.com/jnharton/mud-server/wiki/Colored-Output)
 * [Database Design](http://github.com/jnharton/mud-server/wiki/Database-Design)
-* [Help File Format](https://github.com/jnharton/mud-server/wiki/Help-File-Format)
+* [Help Files](https://github.com/jnharton/mud-server/wiki/Help-Files)

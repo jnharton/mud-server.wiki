@@ -11,6 +11,7 @@ mud-server is a partially completed MUD (multi-user dungeon) server with some of
 
 #### Use
 * [Installation & Setup](https://github.com/jnharton/mud-server/wiki/Installation-and-Setup)
+* [Command Line Options](https://github.com/jnharton/mud-server/wiki/Command-Line-Options)
 * [Modifications]()
 * [Modifications: Adding an Ability](https://github.com/jnharton/mud-server/wiki/Adding-an-Ability-to-MUDServer)
 
